@@ -1,0 +1,129 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: rgb(1, 1, 41);
+}
+
+a{
+    text-decoration: none;
+    color: white;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 30px;
+    color: white;
+}
+header img{
+    height: 75px;
+    width: 90px;
+}
+header ul{
+    list-style: none;
+    display: flex;
+    gap: 15px;
+}
+header ul li:hover{
+    cursor: pointer;
+}
+
+.headerButtons{
+    display: flex;
+    gap: 10px
+}
+
+.headerButtons button:nth-child(1){
+    background-color: rgb(54, 191, 237);
+}
+.headerButtons button:nth-child(1):hover{
+    background-color: rgb(4, 155, 206);
+    transition: 0.3s ease-in-out;
+    cursor: pointer;
+}
+.headerButtons :nth-child(2){
+    background: none;
+    color: white;
+    border: 1px solid rgb(54, 191, 237);
+}
+.headerButtons a{
+    text-decoration: none;
+    color: white;
+}
+.headerButtons :nth-child(2):hover{
+    background-color: rgb(3, 3, 93);
+    transition: 0.3s ease-in-out;
+    cursor: pointer;
+}
+
+.hero{
+    background-image: url("../images/FAQs\ hero.jfif");
+    height: 50vh;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    
+}
+.heroText{
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap:10px;
+    text-align: center;
+    width: 50%;
+    height: 100%;
+    padding: 10px;
+}
+
+.mainWrapper{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.main{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 40px;
+    color: white;
+    padding: 20px;
+    width: 100%;
+    padding: 20px 40px;
+    max-width: 1400px;
+}
+.questionsGroup{
+    display: flex;
+    flex-direction: column;
+    gap:10px;
+}
+.questionBox{
+    background-color: rgb(2, 2, 67);
+    border: 1.5px solid  rgb(9, 9, 161);
+    border-radius: 15px;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.questionBox:hover{
+    background-color: rgb(2, 2, 57);
+    transition: 0.3s ease-in-out;
+    cursor: pointer;
+    transform: scale(1.04);
+}
+
+
+@media(max-width:500px){
+    .heroText h1{
+        font-size: 25px;
+    }
+    .heroText p{
+        font-size: 12px;
+    }
+}
+

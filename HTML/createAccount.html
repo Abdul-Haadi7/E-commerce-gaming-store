@@ -3,9 +3,38 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gaming Cafe - Create account</title>
+    <link rel="stylesheet" href="/CSS/login.css">
+    <title>Gaming Cafe - Create Account</title>
 </head>
 <body>
-    
+    <section class="container">
+        <h2>Create your Gaming Cafe account</h2><br>
+        <form action="">
+            <label for="name">Enter your full name</label>
+            <input type="text" id="name" placeholder="Your full name" required 
+            minlength="3" maxlength="100" pattern="[A-Za-z ]{3,}">
+
+            <label for="number">Enter your phone number</label>
+            <input type="text" required placeholder="Your phone number" 
+            pattern="[0-9]{4}-[0-9]{7}">
+            <label for="email">Enter your email</label>
+            <input type="email" id="email" placeholder="example@gmail.com" required>
+
+            <label for="password">Enter your password</label>
+            <input type="password" id="password" placeholder="Password" 
+            required pattern="(?=.*[A-Za-z])(?=.*[0-9])(?=.*[!@\$&]).{8,}">
+            <button type="submit">Login</button>
+
+            <label class="terms">
+                <input type="checkbox" required>
+                I agree to the Terms and Conditions and Privacy Policy.
+            </label>
+            </form>
+
+        <section class="create">
+            <h3>Already have an account?</h3>
+            <p><a href="./login.html">Login to existing account</a></p>
+        </section>
+    </section>
 </body>
 </html>

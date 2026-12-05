@@ -116,7 +116,7 @@ header button{
 .categoryBox{
     padding: 20px 20px;
     background-color: rgb(2, 2, 67);
-    border: 1.5px solid  rgb(9, 9, 161);;
+    border: 1.5px solid  rgb(9, 9, 161);
     border-radius: 10px;
 }
 .categoryBox:hover{
@@ -152,43 +152,7 @@ header button{
 .categoryBox a{
     color: black;
 }
-hr{
-    margin: 20px 0;
-}
-footer{
-    color: white;
-    padding: 0 15px;
-    padding-bottom: 15px;
-    gap: 10px;
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(150px,1fr));
-}
-footer h3{
-    text-decoration: underline;
-}
-footer .links{
-    display: flex;
-    flex-direction: column;
-    gap:10px
 
-}
-footer ul{
-    list-style: none;
-    line-height: 25px;
-}
-footer ul li:hover{
-    text-decoration: underline;
-    cursor: pointer;
-}
-footer img{
-    max-height: 20px;
-    max-width: 20px;
-    border-radius: 100%;
-    margin-right: 10px;
-}
-.copy{
-    text-align: center;
-}
 @media (max-width: 600px){
     header{
         flex-direction: column;
