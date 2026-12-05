@@ -1,0 +1,216 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: rgb(1, 1, 41);
+}
+
+a{
+    text-decoration: none;
+    color: white;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 30px;
+    color: white;
+}
+header img{
+    height: 75px;
+    width: 90px;
+}
+header ul{
+    list-style: none;
+    display: flex;
+    gap: 15px;
+}
+header ul li:hover{
+    text-decoration: underline;
+    cursor: pointer;
+}
+header button{
+    padding: 10px;
+    border: none;
+    border-radius: 7px;
+    color: white;
+}
+.headerButtons{
+    display: flex;
+    gap: 10px
+}
+
+.headerButtons button:nth-child(1){
+    background-color: rgb(54, 191, 237);
+}
+.headerButtons button:nth-child(1):hover{
+    background-color: rgb(4, 155, 206);
+    transition: 0.3s ease-in-out;
+    cursor: pointer;
+}
+.headerButtons :nth-child(2){
+    background: none;
+    color: white;
+    border: 1px solid rgb(54, 191, 237);
+}
+.headerButtons a{
+    text-decoration: none;
+    color: white;
+}
+.headerButtons :nth-child(2):hover{
+    background-color: rgb(3, 3, 93);
+    transition: 0.3s ease-in-out;
+    cursor: pointer;
+}
+
+.hero{
+    height: 50vh;
+    background-image: url("/images/Hero\ image.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.heroText{
+    color: white;
+    width: 40%;
+    height: 100%;
+    font-size: 15px;
+    padding: 10px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap:15px;
+    overflow: hidden;
+}
+.shop{
+    background-color: rgb(4, 155, 206);
+    padding: 10px;
+    border: none;
+    border-radius: 7px;
+}
+.shop:hover{
+    background-color: rgb(6, 137, 180);
+    transition: 0.3s ease-in-out;
+    cursor: pointer;
+}
+.main{
+    color: white;
+    padding: 20px;
+}
+.mainText{
+    width: 50%;
+}
+.main h1{
+    margin-bottom: 10px;
+}
+.categories{
+    margin-top: 10px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+    gap: 15px;
+}
+.categoryBox{
+    padding: 20px 20px;
+    background-color: rgb(2, 2, 67);
+    border: 1.5px solid  rgb(9, 9, 161);;
+    border-radius: 10px;
+}
+.categoryBox:hover{
+    cursor: pointer;
+    background-color: rgb(1, 1, 56);
+    transform: scale(1.04);
+    transition: 0.3s ease-in-out;
+}
+.categoryBox img{
+    max-height: 40px;
+    max-width: 30%;
+    border-radius: 10px;
+}
+.categoryBox .images{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 40%;
+    margin-top: 10px 0;
+}
+.categoryBox button{
+    margin-top: 10px;
+    padding: 7px;
+    border-radius: 5px;
+    border: none;
+    background-color: rgb(54, 191, 237);
+}
+.categoryBox button:hover{
+    background-color: rgb(4, 155, 206);
+    transition: 0.3s ease-in-out;
+    cursor: pointer;
+}
+.categoryBox a{
+    color: black;
+}
+hr{
+    margin: 20px 0;
+}
+footer{
+    color: white;
+    padding: 0 15px;
+    padding-bottom: 15px;
+    gap: 10px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px,1fr));
+}
+footer h3{
+    text-decoration: underline;
+}
+footer .links{
+    display: flex;
+    flex-direction: column;
+    gap:10px
+
+}
+footer ul{
+    list-style: none;
+    line-height: 25px;
+}
+footer ul li:hover{
+    text-decoration: underline;
+    cursor: pointer;
+}
+footer img{
+    max-height: 20px;
+    max-width: 20px;
+    border-radius: 100%;
+    margin-right: 10px;
+}
+.copy{
+    text-align: center;
+}
+@media (max-width: 600px){
+    header{
+        flex-direction: column;
+        gap: 10px;
+        align-items: center;
+        justify-content: center;
+    }
+    .heroText h1{
+        font-size: 20px;
+    }
+    .mainText h1{
+        font-size: 20px;
+    }
+    .heroText p{
+        font-size: 12px;
+    }
+    .mainText p{
+        font-size: 12px;
+    }
+}
+@media (max-width: 380px){
+    .heroText{
+        text-align: left;
+    }
+}
