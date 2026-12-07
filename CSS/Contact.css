@@ -1,0 +1,141 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: rgb(1, 1, 41);
+}
+
+a{
+    text-decoration: none;
+    color: white;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 30px;
+    color: white;
+}
+header img{
+    height: 75px;
+    width: 90px;
+}
+
+.hero{
+    background-image: url("../images/FAQs\ hero.jfif");
+    height: 50vh;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    
+}
+.heroText{
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap:10px;
+    text-align: center;
+    width: 50%;
+    height: 100%;
+    padding: 10px;
+}
+.mainWrapper{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    background-color: brown;
+}
+.main{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px,1fr));
+    color: white;
+    /* padding: 20px 40px; */
+    padding: 20px;
+    gap: 20px;
+    /* width: fit-content; */
+}
+.main h2{
+    margin-bottom: 20px;
+}
+.form{
+    /* width: 90%; */
+    /* padding: 10px; */
+    background-color: rgb(2, 2, 67);
+    padding: 20px;
+    border-radius: 10px;
+    /* width: 100%; */
+    /* max-width: 400px; */
+    /* max-width: 400px; */
+}
+.form form{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    /* width: 100%; */
+}
+
+form input, textarea{
+    background-color: rgb(4, 4, 102);
+    border: 2px solid rgb(19, 19, 160);
+    padding: 10px;
+    border-radius: 5px;
+    color: white;
+}
+form button{
+    background-color: rgb(2, 2, 67);
+    border: 2px solid rgb(19, 19, 160);
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+}
+form button:hover{
+    background-color: rgb(6, 6, 109);
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+}
+.information{
+    background-color: rgb(2, 2, 67);
+    /* background-color: rgb(2, 2, 67); */
+    padding: 20px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.info img{
+    width: 15%;
+    height: 75%;
+    border-radius: 10px;
+}
+.info{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    align-items: center;
+}
+.map{
+    /* position: absolute; */
+}
+.map img{
+    /* height: 100%; */
+    /* height: fit-content; */
+    border-radius: 10px;
+    width: 100%;
+}
+@media(max-width:500px){
+    .heroText h1{
+        font-size: 25px;
+    }
+    .heroText p{
+        font-size: 12px;
+    }
+    /* .mainWrapper{
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    } */
+}

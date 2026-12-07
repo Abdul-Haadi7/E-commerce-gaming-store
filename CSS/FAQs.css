@@ -22,42 +22,6 @@ header img{
     height: 75px;
     width: 90px;
 }
-header ul{
-    list-style: none;
-    display: flex;
-    gap: 15px;
-}
-header ul li:hover{
-    cursor: pointer;
-}
-
-.headerButtons{
-    display: flex;
-    gap: 10px
-}
-
-.headerButtons button:nth-child(1){
-    background-color: rgb(54, 191, 237);
-}
-.headerButtons button:nth-child(1):hover{
-    background-color: rgb(4, 155, 206);
-    transition: 0.3s ease-in-out;
-    cursor: pointer;
-}
-.headerButtons :nth-child(2){
-    background: none;
-    color: white;
-    border: 1px solid rgb(54, 191, 237);
-}
-.headerButtons a{
-    text-decoration: none;
-    color: white;
-}
-.headerButtons :nth-child(2):hover{
-    background-color: rgb(3, 3, 93);
-    transition: 0.3s ease-in-out;
-    cursor: pointer;
-}
 
 .hero{
     background-image: url("../images/FAQs\ hero.jfif");
@@ -116,7 +80,6 @@ header ul li:hover{
     cursor: pointer;
     transform: scale(1.04);
 }
-
 
 @media(max-width:500px){
     .heroText h1{
