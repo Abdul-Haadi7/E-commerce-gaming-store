@@ -3,6 +3,10 @@
     padding: 0;
     box-sizing: border-box;
 }
+button a{
+    text-decoration: none;
+    color: black;
+}
 body{
     background-image: url("/images/Login\ background.jfif");
     display: flex;

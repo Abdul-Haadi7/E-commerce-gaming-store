@@ -118,13 +118,18 @@ form button:hover{
     align-items: center;
 }
 .map{
-    /* position: absolute; */
+    padding:10px;
 }
 .map img{
     /* height: 100%; */
     /* height: fit-content; */
     border-radius: 10px;
     width: 100%;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+.map img:hover{
+    transform: scale(1.04);
 }
 @media(max-width:500px){
     .heroText h1{

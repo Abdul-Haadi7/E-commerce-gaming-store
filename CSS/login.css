@@ -3,6 +3,10 @@
     padding: 0;
     box-sizing: border-box;
 }
+a{
+    text-decoration: none;
+    color: white;
+}
 body{
     background-image: url("/images/Login\ background.jfif");
     display: flex;

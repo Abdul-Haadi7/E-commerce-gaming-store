@@ -1,0 +1,117 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: rgb(1, 1, 41);
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 30px;
+}
+.logo img{
+    height: 75px;
+    width: 90px;
+}
+.header-buttons button
+{
+    height: 30px;
+    width: 30px;
+    border: none;
+    background-color: transparent;
+}
+header img{
+    border-radius: 100%;
+}
+.header-buttons{
+    display: flex;
+    gap: 30px;
+}
+.header-buttons button:hover{
+    cursor: pointer;
+}
+.header-buttons img{
+    height:40px;
+    width: 40px;
+}
+
+.hero{
+    height: 50vh;
+    background-image: url("/images/Hero\ image.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.heroText{
+    color: white;
+    width: 40%;
+    height: 100%;
+    font-size: 15px;
+    padding: 10px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap:15px;
+    overflow: hidden;
+}
+.search-sort{
+    background-color: rgb(2, 2, 67);
+    /* height: 80px; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 30px;
+    color: white;
+}
+.search-bar input{
+    background-color: transparent;
+    border: 1.5px solid  white;
+    padding: 10px;
+    color: white;
+    border-radius: 10px;
+}
+.sort select:hover{
+    cursor: pointer;
+    background-color: rgb(8, 8, 104);
+    transition: 0.5s ease-in-out;
+}
+.sort select option{
+    background-color: white;
+}
+.sort select{
+    background-color: transparent;
+    padding: 10px;
+    color: white;
+    border-radius: 10px;
+    margin-left: 10px;
+}
+.sort select option{
+    color: black;
+}
+@media (max-width: 600px){
+    .heroText h1{
+        font-size: 20px;
+    }
+    .heroText p{
+        font-size: 12px;
+    }
+}
+@media (max-width: 380px){
+    .heroText{
+        text-align: left;
+    }
+}
+@media(max-width: 550px){
+    .search-sort{
+        flex-direction: column;
+        gap: 10px;
+        justify-content: center;
+        align-items: center;
+        padding: 10px;
+    }
+}
